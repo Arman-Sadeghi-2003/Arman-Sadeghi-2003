@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF00&height=200&section=header&text=Arman%20Sadeghi&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=.NET%20Developer%20-%20Cross-Platform%20Architect%20-%20AI%20and%20Azure%20AI%20Foundry&descSize=16&descAlignY=60" width="100%" alt="Arman Sadeghi banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF00&height=200&section=header&text=Arman%20Sadeghi&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=.NET%20Developer%20-%20AI%20Manager%20-%20Software%20Architecture&descSize=16&descAlignY=60" width="100%" alt="Arman Sadeghi banner"/>
 
 <a href="https://github.com/Arman-Sadeghi-2003">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=00FF00&background=0D111700&center=true&vCenter=true&width=700&lines=Hi+there!+I+am+Arman+Sadeghi+%F0%9F%91%8B;.NET+and+C%23+Developer;Cross-Platform+App+Architect;AI+Agent+and+Azure+AI+Engineer" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=1000&color=00FF00&background=0D111700&center=true&vCenter=true&width=700&lines=Hi+there!+I+am+Arman+Sadeghi+%F0%9F%91%8B;.NET+and+C%23+Developer;Cross-Platform+App+Architect;AI+Manager+and+Agentic+Systems;Exploring+Data+Analytics+and+Security" alt="Typing SVG"/>
 </a>
 
-**Building cross-platform apps with C#, .NET MAUI, Avalonia, and AI agent frameworks like AutoGen and Pydantic**
+**Building cross-platform .NET applications, intelligent agentic systems, and local-first analytics solutions**
 
 <img src="https://komarev.com/ghpvc/?username=Arman-Sadeghi-2003&color=00C853&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/Arman-Sadeghi-2003?color=00C853&labelColor=0D1117&style=for-the-badge&logo=github" alt="Followers"/>
@@ -18,26 +18,27 @@
 
 ## 🧑‍💻 About Me
 
-I'm a **.NET Developer** based in **Tehran, Iran**, specializing in **cross-platform applications** with **C#**, **.NET MAUI**, and **Avalonia**. I'm currently focused on **AI agent frameworks**: **Pydantic**, **AutoGen (.NET/Python)**, and **Azure AI Foundry**.
+I'm a **.NET Developer & AI Manager** based in **Tehran, Iran**, building maintainable desktop and cross-platform applications with **C#**, **.NET**, **Avalonia**, and **WPF**. My current work explores **agentic AI**, **local-first inference**, and **automated data analytics** using **Python**, **Pydantic AI**, **Semantic Kernel**, and **Ollama**. I'm also deepening my knowledge of **statistics**, **data analysis**, **machine learning**, and **secure system architecture**.
 
 ```csharp
 var arman = new Developer
 {
     Location     = "Tehran, Iran",
-    Role         = ".NET Developer & Cross-Platform Architect",
-    Passions     = ["Cross-Platform Development", "AI Integration", "UI/UX Design"],
-    CurrentFocus = "Pydantic, AutoGen .NET/Python & Azure AI Foundry",
-    TechStack    = ["C#", ".NET", "Python", "Pydantic", "AutoGen", "Azure AI"],
-    Motto        = "Code once, run everywhere! 🚀"
+    Role         = ".NET Developer & AI Manager",
+    Passions     = ["Software Architecture", "Agentic AI", "Data Analytics", "UI/UX Design"],
+    CurrentFocus = "Local-first AI, Analytics Automation & System Design",
+    TechStack    = ["C#", ".NET", "Avalonia", "Python", "Pydantic AI", "SQL", "Ollama"],
+    Motto        = "Keep learning, build intelligently! 🚀"
 };
 ```
 
 | | Focus | Description |
 |---|---|---|
-| 🚀 | **.NET Innovation** | Pushing the .NET ecosystem further |
-| 🌐 | **Cross-Platform** | C#/.NET MAUI and Avalonia on desktop, mobile, and web |
-| 🤖 | **AI Integration** | Agent-based features with AutoGen and Azure AI |
-| 🔧 | **Problem Solving** | Complex problems into maintainable solutions |
+| 🚀 | **.NET Innovation** | Building maintainable applications with .NET, MVVM and dependency injection |
+| 🌐 | **Cross-Platform** | Avalonia for desktop and browser applications, with WPF for Windows |
+| 🤖 | **AI Integration** | Tool-driven AI agents, local LLMs and intelligent automation |
+| 🔧 | **System Design** | Modular architecture, security and maintainable solutions |
+| 📊 | **Data Analytics** | SQL, automated analysis and ongoing statistical learning |
 
 ---
 
@@ -55,15 +56,23 @@ var arman = new Developer
 <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
 <img src="https://img.shields.io/badge/Avalonia-0D1117?style=for-the-badge&logo=avaloniaui&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/.NET_MAUI-00A86B?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pydantic-0D1117?style=for-the-badge&logo=pydantic&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/Pydantic_AI-0D1117?style=for-the-badge&logo=pydantic&logoColor=00FF00"/>
 <img src="https://img.shields.io/badge/AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
 <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Semantic_Kernel-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
 
 **Databases**<br/>
 <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
+
+**Data Analytics (Learning)**<br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
 
 **Design**<br/>
 <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=black"/>
@@ -71,6 +80,9 @@ var arman = new Developer
 <img src="https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white"/>
 
 **Tools**<br/>
+<img src="https://img.shields.io/badge/uv-0D1117?style=for-the-badge&logo=uv&logoColor=00FF00"/>
+<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
 <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -84,14 +96,14 @@ var arman = new Developer
 ## 🤝 Let's Collaborate
 
 ```diff
-+ AI Agent Frameworks (AutoGen .NET/Python)
-+ Data Validation and Modeling (Pydantic)
-+ Azure AI Foundry and Cloud AI Solutions
-+ Cross-Platform Applications (Avalonia, MAUI)
-+ Open Source AI Projects and Community Building
++ Agentic AI and Local-first LLM Applications
++ Analytics Automation and Data-driven Systems
++ Cross-Platform .NET Applications (Avalonia, WPF, MAUI)
++ Modular Software Architecture and Secure System Design
++ Open Source Developer Tools and Community Building
 ```
 
-> **Philosophy:** "Validate data, automate agents, scale intelligence" 🌟
+> **Philosophy:** "Learn continuously, design thoughtfully, build intelligently" 🌟
 
 ---
 
@@ -135,7 +147,7 @@ var arman = new Developer
 <a href="mailto:armanwollf007@gmail.com"><img src="https://img.shields.io/badge/Personal_Mail-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF00"/></a>
 <a href="mailto:Terminator_arman@yahoo.com"><img src="https://img.shields.io/badge/Yahoo-6001D2?style=for-the-badge&logo=yahoo&logoColor=white"/></a>
 
-**💬 Let's talk .NET, cross-platform architecture, AI agents, and Azure AI!**
+**💬 Let's talk .NET, software architecture, agentic AI, and data analytics!**
 
 <em>I love connecting with fellow developers. Say hi, I'll be happy to meet you! 🙂</em>
 
