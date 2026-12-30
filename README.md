@@ -140,12 +140,10 @@ var arman = new Developer
 <div align="center">
 
 <a href="https://x.com/_Arman_Sadeghi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="https://github.com/Arman-Sadeghi-2003"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00FF00"/></a>
-<a href="https://t.me/AILC_AS"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
+<a href="https://t.me/Arman_Sadeghi2"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 <br/>
 <a href="mailto:ailc.company.arman@gmail.com"><img src="https://img.shields.io/badge/Work_Mail-00C853?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="mailto:armanwollf007@gmail.com"><img src="https://img.shields.io/badge/Personal_Mail-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF00"/></a>
-<a href="mailto:Terminator_arman@yahoo.com"><img src="https://img.shields.io/badge/Yahoo-6001D2?style=for-the-badge&logo=yahoo&logoColor=white"/></a>
+<a href="mailto:AILC-Arman-Sadeghi@outlook.com"><img src="https://img.shields.io/badge/Personal_Mail-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF00"/></a>
 
 **💬 Let's talk .NET, software architecture, agentic AI, and data analytics!**
 
